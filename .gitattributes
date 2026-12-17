@@ -1,0 +1,8 @@
+*.fbx binary
+*.blend binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.asset text eol=lf
+*.meta text eol=lf
+*.unity text eol=lf
